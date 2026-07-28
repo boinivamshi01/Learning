@@ -3,9 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Simple Program</title>
 </head>
 <body>
-    
+    <h1>Simple JavaScript Program</h1>
+    <p id="message">Click the button to see a message.</p>
+    <button onclick="showMessage()">Show Message</button>
+
+    <script>
+        function showMessage() {
+            document.getElementById('message').textContent = 'Hello, world! This is a basic program.';
+        }
+    </script>
 </body>
 </html>
